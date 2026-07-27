@@ -8,3 +8,7 @@ def test_reverse():
 def test_is_palindrome():
     assert is_palindrome("racecar") is True
     assert is_palindrome("hello") is False
+
+
+def test_title_case():
+    assert title_case("hello world") == "Hello World"
